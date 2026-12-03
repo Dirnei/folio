@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.astro/
+test-results/
+playwright-report/
+.vitest/
+# Real applicant data — never commit
+private/
+*.bewerbung.json
+Bewerbung_*.pdf
+Bewerbung_*.json
+Lebenslauf*.pdf

@@ -1,0 +1,12 @@
+---
+import Legal from '../layouts/Legal.astro';
+import { operatorValues } from '../lib/operator.mjs';
+const o = operatorValues();
+---
+<Legal title="Impressum">
+  <h1>Impressum</h1>
+  <p>Angaben gemäß § 5 DDG</p>
+  <p><strong>{o.OPERATOR_NAME}</strong><br />{o.OPERATOR_STREET}<br />{o.OPERATOR_CITY}</p>
+  <p><strong>Kontakt</strong><br />E-Mail: <a href={`mailto:${o.OPERATOR_EMAIL}`}>{o.OPERATOR_EMAIL}</a></p>
+  <p><strong>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</strong><br />{o.OPERATOR_NAME}, Anschrift wie oben</p>
+</Legal>

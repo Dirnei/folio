@@ -1,0 +1,9 @@
+---
+import Base from './Base.astro';
+const { title } = Astro.props;
+---
+<Base title={`${title} – Folio`}>
+  <article class="legal">
+    <slot />
+  </article>
+</Base>

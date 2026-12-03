@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import Editor from '../components/Editor.svelte';
+---
+<Base title="Folio – Bewerbung erstellen" app>
+  <Editor client:only="svelte" />
+  <noscript>Diese Anwendung benötigt JavaScript.</noscript>
+</Base>
